@@ -1,0 +1,13 @@
+{
+  "Assets": [
+    {
+      "PackageId": "Zea.DownloadManager.App",
+      "Version": "0.1.1",
+      "Type": "Full",
+      "FileName": "https://github.com/nguyentovan/Zea.Releases/releases/download/downloadmanager-v0.1.1/Zea.DownloadManager.App-0.1.1-stable-full.nupkg",
+      "SHA1": "FD6596C2123CC4C523D3AD1E1A0776E9E83F5888",
+      "SHA256": "4A5C2282CE52D1E94BFE9A002E4101D9A4842F61440D0CDE564E5A641B7DB657",
+      "Size": 26316546
+    }
+  ]
+}
