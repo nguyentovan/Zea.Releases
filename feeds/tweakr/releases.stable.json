@@ -2,12 +2,12 @@
   "Assets": [
     {
       "PackageId": "Zea.Tweakr.App",
-      "Version": "1.0.13",
+      "Version": "1.0.14",
       "Type": "Full",
-      "FileName": "https://github.com/nguyentovan/Zea.Releases/releases/download/tweakr-v1.0.13/Zea.Tweakr.App-1.0.13-stable-full.nupkg",
-      "SHA1": "056396130A54513583E2C6BD14FA54E519755C65",
-      "SHA256": "7D5AE99D6715D7F4A199BA70EBE11A700D9782278F7B35C5990B95469CB0479D",
-      "Size": 41852260
+      "FileName": "https://github.com/nguyentovan/Zea.Releases/releases/download/tweakr-v1.0.14/Zea.Tweakr.App-1.0.14-stable-full.nupkg",
+      "SHA1": "74E5F65B00EB11806B7A13A48FC3FE905845B68F",
+      "SHA256": "7DEFDE823879B69729DE35DB51AC6738A1B1F744E8C30D0DE79382518856D2F5",
+      "Size": 41853224
     }
   ]
 }
