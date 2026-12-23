@@ -13,9 +13,11 @@ Tải các ứng dụng Zea dành cho Windows x64 tại [Releases](https://githu
 - Nhận liên kết tệp trực tiếp từ Chrome, Edge hoặc Brave bằng **Ctrl + chuột phải**, rồi chọn **Download with Zea**. Bật tùy chọn này trong **Cài đặt hệ thống**.
 - Chạy trong khay hệ thống và hỗ trợ khởi động cùng Windows.
 
-[Tải Zea Download Manager 0.1.0](https://github.com/nguyentovan/Zea.Releases/releases/tag/downloadmanager-v0.1.0).
+[Tải Zea Download Manager 0.1.1](https://github.com/nguyentovan/Zea.Releases/releases/tag/downloadmanager-v0.1.1).
 
-Giải nén toàn bộ `Zea.DownloadManager-0.1.0-win-x64-Portable.zip` vào thư mục sử dụng và chạy `Zea.AppDownloadManager.exe`. Giữ nguyên các tệp đi kèm. Ứng dụng lưu dữ liệu tại `%LOCALAPPDATA%\Zea.DownloadManager`.
+Giải nén toàn bộ `Zea.DownloadManager.App-stable-Portable.zip` và chạy launcher `Zea.AppDownloadManager.exe` ở thư mục gốc. Giữ nguyên `Update.exe`, `.portable` và thư mục `current/` để tự cập nhật. Ứng dụng lưu dữ liệu tại `%LOCALAPPDATA%\Zea.DownloadManager`. Mở **Cài đặt hệ thống** để kiểm tra hoặc áp dụng bản cập nhật.
+
+Bản ZIP 0.1.0 cần được thay thủ công một lần bằng gói portable mới để bật tự cập nhật. Giữ dữ liệu trong LocalAppData khi thay gói.
 
 ## Zea Tweakr
 
